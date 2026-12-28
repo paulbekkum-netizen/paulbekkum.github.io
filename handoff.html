@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PracticeOps Handoff: intake, follow-up and workflow setup for independent clinics</title>
+<meta name="description" content="Done-for-you intake sorting, follow-up reminders and written procedures for independent functional medicine, chiropractic and integrative clinics.">
+<!-- Staging copy. Remove this line when the page moves to practiceops.us. -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="handoff.css">
+</head>
+<body class="bg-white font-body text-[17px] leading-relaxed text-ink">
+
+<header class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
+  <p class="font-display text-xl font-bold text-navy">PracticeOps Handoff</p>
+  <a href="#audit" class="py-2 font-semibold text-teal-deep underline underline-offset-4">Request an audit</a>
+</header>
+
+<main>
+<section class="bg-mist">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 lg:grid-cols-[1fr_1.05fr] lg:py-20">
+    <div>
+      <h1 class="font-display text-4xl leading-[1.1] font-bold text-balance text-navy sm:text-5xl">Stop losing patients between the first booking and the follow-up</h1>
+      <p class="mt-6 max-w-[34rem] text-lg">We set up your intake sorting, follow-up reminders and written procedures, so the team you already have can keep up without another hire.</p>
+      <p class="mt-4 max-w-[34rem]">For independent functional medicine, chiropractic and integrative clinics.</p>
+      <a href="#audit" class="mt-8 inline-block rounded-md bg-teal-deep px-7 py-4 font-bold text-white hover:bg-navy">Request a workflow audit</a>
+    </div>
+
+    <div class="rounded-sm bg-white p-5 shadow-[0_2px_0_var(--color-line)] ring-1 ring-line sm:p-7">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h2 class="font-display text-xl font-bold text-navy">New patient routing slip</h2>
+        <div role="group" aria-label="Compare the routing slip" class="flex rounded-md ring-1 ring-navy">
+          <button type="button" data-view="today" aria-pressed="true" class="cursor-pointer rounded-l-md px-4 py-2 text-base font-semibold text-navy aria-pressed:bg-navy aria-pressed:text-white">Today</button>
+          <button type="button" data-view="after" aria-pressed="false" class="cursor-pointer rounded-r-md px-4 py-2 text-base font-semibold text-navy aria-pressed:bg-navy aria-pressed:text-white">With Handoff</button>
+        </div>
+      </div>
+      <ol id="slip" class="mt-5 space-y-2" aria-live="polite"></ol>
+      <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-sm">
+        <li class="owner pl-2" data-owner="desk">Front desk</li>
+        <li class="owner pl-2" data-owner="doctor">Doctor</li>
+        <li class="owner pl-2" data-owner="auto">Runs on its own</li>
+      </ul>
+      <p class="mt-3 text-sm">An example. Your audit maps your own steps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-5 py-16 lg:py-24">
+  <h2 class="max-w-2xl font-display text-3xl font-bold text-navy sm:text-4xl">Three things we build for you</h2>
+  <div class="mt-10 divide-y divide-line border-y border-line">
+    <article class="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
+      <h3 class="font-display text-2xl font-semibold text-navy">Intake sorting</h3>
+      <div class="max-w-[42rem]">
+        <p>Forms go out when a visit is booked, and missing ones get chased. Answers are sorted by rules you approve, and anything you mark as urgent goes straight to a person.</p>
+        <p class="mt-3"><strong>You get:</strong> a one-page brief for the doctor to check before each new patient visit.</p>
+      </div>
+    </article>
+    <article class="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
+      <h3 class="font-display text-2xl font-semibold text-navy">Follow-up reminders</h3>
+      <div class="max-w-[42rem]">
+        <p>Patients who leave without a next visit, miss one, or go quiet get a reminder in your clinic's own words, on a schedule you choose.</p>
+        <p class="mt-3"><strong>You get:</strong> the message sequence, plus a daily list of who still needs a call from your team.</p>
+      </div>
+    </article>
+    <article class="grid gap-3 py-8 md:grid-cols-[1fr_2fr] md:gap-10">
+      <h3 class="font-display text-2xl font-semibold text-navy">Written procedures</h3>
+      <div class="max-w-[42rem]">
+        <p>We take the task that lives in one person's head, write it down, name who owns it, and automate the repeat steps where that makes sense.</p>
+        <p class="mt-3"><strong>You get:</strong> a one-page procedure your team can follow and edit.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="bg-navy text-white">
+  <div class="mx-auto max-w-6xl px-5 py-16 lg:py-20">
+    <h2 class="font-display text-3xl font-bold sm:text-4xl">How it works</h2>
+    <ol class="mt-10 grid gap-10 md:grid-cols-3">
+      <li><h3 class="font-display text-2xl font-semibold">1. Find the bottleneck</h3><p class="mt-2">We walk through how a new patient moves through your clinic and pick the one handoff that costs you the most.</p></li>
+      <li><h3 class="font-display text-2xl font-semibold">2. Build one fix</h3><p class="mt-2">You get a fixed scope and price in writing before work starts. We build around the systems you already use where they allow it.</p></li>
+      <li><h3 class="font-display text-2xl font-semibold">3. Hand it to your team</h3><p class="mt-2">Your staff gets a one-page guide and a test run. We compare the numbers with where you started.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-2 lg:gap-20 lg:py-24">
+  <div>
+    <h2 class="font-display text-3xl font-bold text-navy">Built by a practice owner</h2>
+    <p class="mt-5 max-w-[36rem]">I'm Dr. Paul Bekkum, DC, a chiropractor in practice since 1992. Handoff is the operations side of my work: getting the routine steps out of people's heads so the doctor and the front desk can spend their time with patients.</p>
+  </div>
+  <dl class="space-y-6">
+    <div><dt class="font-bold text-navy">Do we have to change our records system?</dt><dd class="mt-1">No. We start with what you have. If your system can't support a step, we tell you before you pay for it.</dd></div>
+    <div><dt class="font-bold text-navy">Does the software make clinical decisions?</dt><dd class="mt-1">No. It sorts, drafts and reminds. A clinician reviews the brief and makes every clinical decision.</dd></div>
+    <div><dt class="font-bold text-navy">What about patient privacy?</dt><dd class="mt-1">The audit uses no patient information. If a build needs it, a business associate agreement is signed first.</dd></div>
+  </dl>
+</section>
+
+<section id="audit" class="bg-mist">
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 lg:grid-cols-[1fr_1.2fr] lg:gap-20 lg:py-24">
+    <div>
+      <h2 class="font-display text-3xl font-bold text-navy sm:text-4xl">Request a workflow audit</h2>
+      <p class="mt-5 max-w-[30rem]">Tell us where work gets stuck. We'll reply by email to set up a short call. If we're booked, you'll go on the waitlist and we'll tell you so.</p>
+    </div>
+    <form id="audit-form" class="space-y-5" novalidate>
+      <div><label for="name" class="block font-semibold text-navy">Name</label>
+        <input id="name" name="name" autocomplete="name" required class="mt-1 w-full rounded-md border border-navy/60 bg-white px-4 py-3"></div>
+      <div><label for="clinic" class="block font-semibold text-navy">Clinic name</label>
+        <input id="clinic" name="clinic" autocomplete="organization" required class="mt-1 w-full rounded-md border border-navy/60 bg-white px-4 py-3"></div>
+      <div><label for="email" class="block font-semibold text-navy">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required class="mt-1 w-full rounded-md border border-navy/60 bg-white px-4 py-3"></div>
+      <div><label for="bottleneck" class="block font-semibold text-navy">Biggest bottleneck</label>
+        <p id="hint" class="text-base">For example, new patient forms come back late. Please leave out patient information.</p>
+        <textarea id="bottleneck" name="bottleneck" rows="4" required aria-describedby="hint" class="mt-1 w-full rounded-md border border-navy/60 bg-white px-4 py-3"></textarea></div>
+      <div hidden><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <button class="cursor-pointer rounded-md bg-teal-deep px-7 py-4 font-bold text-white hover:bg-navy disabled:opacity-60">Request a workflow audit</button>
+      <p id="status" role="status" class="font-semibold text-navy"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="mx-auto max-w-6xl px-5 py-10 text-base">
+  <p>PracticeOps is a service of Integrix Health, LLC. Questions? <a class="text-teal-deep underline" href="mailto:drbekkum@integrix.health">drbekkum@integrix.health</a></p>
+</footer>
+
+<script>
+// Paste a Formspree form URL or a Zapier catch-hook URL here to receive requests.
+// While it is empty, requests are saved in the visitor's browser only, and the page
+// asks them to finish by email so that no lead is lost without anyone knowing.
+const WEBHOOK_URL = '';
+const FALLBACK_EMAIL = 'drbekkum@integrix.health';
+
+const STEPS = [
+  ['Forms go out',        ['desk', 'Front desk emails them'],        ['auto', 'Sent when the visit is booked']],
+  ['Missing forms',       ['desk', 'Front desk calls, if there is time'], ['auto', 'Reminder sent until they are in']],
+  ['Answers sorted',      ['doctor', 'Doctor reads every page'],     ['auto', 'Sorted by your rules, urgent ones to a person']],
+  ['Pre-visit brief',     ['doctor', 'Doctor pieces it together'],   ['doctor', 'Drafted, then checked by the doctor']],
+  ['The visit',           ['doctor', 'Doctor and patient'],          ['doctor', 'Doctor and patient']],
+  ['Next visit booked',   ['desk', 'Whoever remembers to ask'],      ['auto', 'Reminder sent, front desk sees who is left']],
+];
+const slip = document.getElementById('slip');
+function showSlip(view) {
+  slip.innerHTML = STEPS.map(([step, today, after]) => {
+    const [owner, text] = view === 'after' ? after : today;
+    return `<li class="owner grid gap-x-4 bg-mist/60 px-4 py-2.5 sm:grid-cols-[9.5rem_1fr]" data-owner="${owner}"><span class="font-semibold text-navy">${step}</span><span>${text}</span></li>`;
+  }).join('');
+  document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view));
+}
+document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => showSlip(b.dataset.view)));
+showSlip('today');
+
+const form = document.getElementById('audit-form');
+const statusEl = document.getElementById('status');
+
+function saveLocally(lead) {
+  try {
+    const all = JSON.parse(localStorage.getItem('handoff-requests') || '[]');
+    localStorage.setItem('handoff-requests', JSON.stringify([...all, lead]));
+  } catch { /* storage can be blocked; the email link still works */ }
+}
+function askForEmail(lead, message) {
+  const body = `Name: ${lead.name}\nClinic: ${lead.clinic}\nEmail: ${lead.email}\nBiggest bottleneck: ${lead.bottleneck}`;
+  const link = document.createElement('a');
+  link.href = `mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent('Workflow audit request')}&body=${encodeURIComponent(body)}`;
+  link.textContent = `Email it to ${FALLBACK_EMAIL}`;
+  link.className = 'underline';
+  statusEl.replaceChildren(message + ' ', link);
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!form.reportValidity()) return;
+  const data = new FormData(form);
+  if (data.get('_gotcha')) return;
+  data.append('submitted_at', new Date().toISOString());
+  const lead = Object.fromEntries(data);
+  const button = form.querySelector('button');
+
+  if (!WEBHOOK_URL) {
+    saveLocally(lead);
+    askForEmail(lead, 'One more step: your request has not been sent yet.');
+    return;
+  }
+  button.disabled = true;
+  statusEl.textContent = 'Sending your request';
+  try {
+    const res = await fetch(WEBHOOK_URL, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error(res.status);
+    form.reset();
+    statusEl.textContent = "Request received. We'll reply by email.";
+  } catch {
+    saveLocally(lead);
+    askForEmail(lead, 'Your request did not go through.');
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

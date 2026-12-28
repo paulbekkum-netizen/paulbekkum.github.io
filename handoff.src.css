@@ -1,0 +1,34 @@
+/* Source for handoff.css. Rebuild after changing classes in handoff.html:
+   npx @tailwindcss/cli -i handoff.src.css -o handoff.css --minify */
+@import "tailwindcss" source(none);
+@source "./handoff.html";
+
+@theme {
+  --font-display: "Exo 2", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+  --color-navy: #1b3664;
+  --color-teal: #00a4a6;
+  --color-teal-deep: #00696b;
+  --color-orange: #f68b1e;
+  --color-orange-deep: #9a4b00;
+  --color-ink: #22304a;
+  --color-mist: #eaf2f5;
+  --color-line: #c3d2db;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  :focus-visible { outline: 3px solid var(--color-orange); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+}
+
+/* Who does each step on the routing slip: same color code as the PracticeOps care-plan tool */
+@layer components {
+  .owner { border-left: 6px solid var(--color-line); transition: border-color .25s; }
+  .owner[data-owner="desk"] { border-color: var(--color-orange); }
+  .owner[data-owner="doctor"] { border-color: var(--color-navy); }
+  .owner[data-owner="auto"] { border-color: var(--color-teal); }
+}
